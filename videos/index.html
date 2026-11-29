@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Promos de los vídeos · Lupa Financiera</title>
+<meta name="description" content="Las promociones que salen en nuestros vídeos, con lo que piden y la fecha en que las comprobamos.">
+<link rel="canonical" href="https://lupafinanzas.github.io/videos/">
+<meta name="theme-color" content="#0b2e25">
+<link rel="icon" href="../logo.jpg">
+<link rel="stylesheet" href="../fuentes.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Figtree,system-ui,sans-serif;background:#0b1020;color:#111;padding:24px 16px 48px;line-height:1.4}
+main{max-width:520px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
+h1{color:#fff;font-size:1.7rem;text-align:center}
+.nota{color:#c9d0e8;text-align:center;font-size:.9rem}
+article{background:#fff;border:3px solid #111;border-radius:18px;box-shadow:6px 7px 0 #000;padding:18px;display:flex;flex-direction:column;gap:10px}
+.tag{align-self:flex-start;font-weight:700;font-size:.75rem;border:2px solid currentColor;border-radius:8px;padding:2px 8px;color:#c81e1e}
+.tag.sin{color:#2f55d4}
+h2{font-size:1.25rem}
+.fecha{font-size:.82rem;color:#555}
+a.btn{display:block;text-align:center;background:#ffd23f;color:#111;font-weight:700;text-decoration:none;border:3px solid #111;border-radius:12px;padding:12px}
+article.caducada{opacity:.55}
+footer{text-align:center;font-size:.9rem}
+footer a{color:#ffd23f}
+</style>
+</head>
+<body>
+<main>
+  <h1>Promos de los vídeos</h1>
+  <p class="nota">En las marcadas como Publicidad, yo recibo una recompensa si te apuntas con mi enlace. Más de 18 años. No es asesoramiento financiero.</p>
+
+  <!-- La más reciente, arriba. data-fin: último día válido (AAAA-MM-DD), si la fuente lo publica. -->
+  <article data-fin="2026-12-31">
+    <span class="tag">PUBLICIDAD</span>
+    <h2>TopCashback: 5 € de bono</h2>
+    <p>Verificar la cuenta y ganar al menos 5 € de reembolso en 180 días. No todas las tiendas cuentan. Yo gano 10 € si tú ganas 10 €.</p>
+    <p class="fecha">Comprobado el 28/11/2026 · Registro con bono hasta el 31/12/2026 · Puede cambiar</p>
+    <a class="btn" href="../ir/topcashback/?x=yt" rel="sponsored nofollow">Ir a mi invitación de TopCashback</a>
+  </article>
+
+  <article>
+    <span class="tag">PUBLICIDAD</span>
+    <h2>SumUp: 10 € para ti y 10 € para quien invita</h2>
+    <p>Verificar la cuenta y hacer 3 pagos en tiendas (10 € en total) en 30 días. Residentes en España, sin otra promoción de SumUp Pay.</p>
+    <p class="fecha">Comprobado el 28/11/2026 · Sin fecha de fin publicada · Puede cambiar</p>
+    <a class="btn" href="../ir/sumup-referidos/?x=yt" rel="sponsored nofollow">Ir a mi invitación de SumUp</a>
+  </article>
+
+  <article data-fin="2027-10-28">
+    <span class="tag sin">SIN ENLACE DE REFERIDO</span>
+    <h2>Monzo: 10 € netos por un pago</h2>
+    <p>Ser nuevo, entrar con la invitación de un conocido, meter dinero y pagar una vez con su tarjeta en 30 días.</p>
+    <p class="fecha">Comprobado el 28/11/2026 · Programa hasta el 28/10/2027 · Puede cambiar</p>
+    <a class="btn" href="https://monzo.com/es/ayuda/primeros-pasos/ayuda-da-y-recibe" rel="nofollow">Ver las condiciones en Monzo</a>
+  </article>
+
+  <footer><a href="../promociones.html">Ver todas las promociones</a> · <a href="../index.html">Inicio</a></footer>
+</main>
+<script>
+const hoy=new Date().toLocaleDateString('sv-SE');
+document.querySelectorAll('article[data-fin]').forEach(a=>{if(hoy>a.dataset.fin){a.classList.add('caducada'); const b=a.querySelector('.btn'); b.textContent='Promoción caducada'; b.removeAttribute('href');}});
+</script>
+<script data-goatcounter="https://lupafinanzas.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

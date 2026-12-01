@@ -15400,6 +15400,23 @@
       "Título/meta de la ficha: 3 % cashback (título o meta de la ficha)",
       "Datos de la ficha: cashback 3 %"
      ]
+    },
+    {
+     "plataforma": "mycashbacks",
+     "pct": 4.8,
+     "hasta_pct": true,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
+     "fin": null,
+     "fuente": "https://www.mycashbacks.com/es/clickundboat/",
+     "leido": "2026-12-01",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: Click&Boat cashback 4,8%",
+      "Bloque de la ficha: Hasta el 4,8%"
+     ]
     }
    ]
   },

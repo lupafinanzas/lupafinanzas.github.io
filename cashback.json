@@ -47050,23 +47050,6 @@
      "variante": "Sets exclusivos de LEGO®"
     },
     {
-     "plataforma": "mycashbacks",
-     "pct": 5.6,
-     "hasta_pct": true,
-     "tipo": "habitual",
-     "tope": null,
-     "primera_compra": false,
-     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
-     "fin": null,
-     "fuente": "https://www.mycashbacks.com/es/lego/",
-     "leido": "2026-12-04",
-     "doble_lectura": true,
-     "lecturas": [
-      "Título de la ficha: LEGO cashback 5,6%",
-      "Bloque de la ficha: Hasta el 5,6%"
-     ]
-    },
-    {
      "plataforma": "Widilo",
      "pct": 6.0,
      "hasta_pct": false,

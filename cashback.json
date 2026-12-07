@@ -477,6 +477,23 @@
       "Título/meta de la ficha: 6 % cashback (título o meta de la ficha)",
       "Datos de la ficha: cashback 6 %"
      ]
+    },
+    {
+     "plataforma": "mycashbacks",
+     "pct": 9.6,
+     "hasta_pct": true,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
+     "fin": null,
+     "fuente": "https://www.mycashbacks.com/es/3ina/",
+     "leido": "2026-12-07",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: 3ina cashback 9,6%",
+      "Bloque de la ficha: Hasta el 9,6%"
+     ]
     }
    ]
   },
@@ -697,6 +714,23 @@
      "lecturas": [
       "Bloque de la ficha: Por compra online 10,50%",
       "HTML de la ficha: 10,50%"
+     ]
+    },
+    {
+     "plataforma": "mycashbacks",
+     "pct": 24.0,
+     "hasta_pct": true,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
+     "fin": null,
+     "fuente": "https://www.mycashbacks.com/es/abbyy/",
+     "leido": "2026-12-07",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: ABBYY cashback 24%",
+      "Bloque de la ficha: Hasta el 24%"
      ]
     }
    ]
@@ -5098,6 +5132,24 @@
       "Bloque de la ficha: Por contratación 9,80%",
       "HTML de la ficha: 9,80%"
      ]
+    },
+    {
+     "plataforma": "mycashbacks",
+     "pct": 9.2,
+     "hasta_pct": false,
+     "habitual_pct": 9.2,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
+     "fin": null,
+     "fuente": "https://www.mycashbacks.com/es/assist-card/",
+     "leido": "2026-12-07",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: Assist Card Cashback 9,2%",
+      "Bloque de la ficha: CASHBACK 9,2%"
+     ]
     }
    ]
   },
@@ -7244,6 +7296,23 @@
      "lecturas": [
       "Título/meta de la ficha: 6,4 % cashback (título o meta de la ficha)",
       "Datos de la ficha: cashback 6,4 %"
+     ]
+    },
+    {
+     "plataforma": "mycashbacks",
+     "pct": 6.4,
+     "hasta_pct": true,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
+     "fin": null,
+     "fuente": "https://www.mycashbacks.com/es/balearia/",
+     "leido": "2026-12-07",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: Balearia cashback 6,4%",
+      "Bloque de la ficha: Hasta el 6,4%"
      ]
     }
    ]
@@ -12455,6 +12524,23 @@
       "Título/meta de la ficha: 1,5 % cashback (título o meta de la ficha)",
       "Datos de la ficha: cashback 1,5 %"
      ]
+    },
+    {
+     "plataforma": "mycashbacks",
+     "pct": 2.4,
+     "hasta_pct": true,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
+     "fin": null,
+     "fuente": "https://www.mycashbacks.com/es/camperdays/",
+     "leido": "2026-12-07",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: CamperDays cashback 2,4%",
+      "Bloque de la ficha: Hasta el 2,4%"
+     ]
     }
    ]
   },
@@ -14192,6 +14278,24 @@
       "Título/meta de la ficha: 1,5 % cashback (título o meta de la ficha)",
       "Datos de la ficha: cashback 1,5 %"
      ]
+    },
+    {
+     "plataforma": "mycashbacks",
+     "pct": 2.4,
+     "hasta_pct": false,
+     "habitual_pct": 2.4,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
+     "fin": null,
+     "fuente": "https://www.mycashbacks.com/es/centauro/",
+     "leido": "2026-12-07",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: Centauro cashback 2,4%",
+      "Bloque de la ficha: CASHBACK 2,4%"
+     ]
     }
    ]
   },
@@ -14443,6 +14547,30 @@
      "lecturas": [
       "Título/meta de la ficha: 7,5 % cashback (título o meta de la ficha)",
       "Datos de la ficha: cashback 7,5 %"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cfab",
+   "nombre": "cfab",
+   "filas": [
+    {
+     "plataforma": "mycashbacks",
+     "pct": 12.8,
+     "hasta_pct": false,
+     "habitual_pct": 12.8,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
+     "fin": null,
+     "fuente": "https://www.mycashbacks.com/es/cfab/",
+     "leido": "2026-12-07",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: cfab Cashback 12,8%",
+      "Bloque de la ficha: CASHBACK 12,8%"
      ]
     }
    ]
@@ -22647,6 +22775,24 @@
       "Bloque de la ficha: Compra online 2,45%",
       "HTML de la ficha: 2,45%"
      ]
+    },
+    {
+     "plataforma": "mycashbacks",
+     "pct": 3.2,
+     "hasta_pct": false,
+     "habitual_pct": 3.2,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
+     "fin": null,
+     "fuente": "https://www.mycashbacks.com/es/driffle/",
+     "leido": "2026-12-07",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: Driffle Cashback 3,2%",
+      "Bloque de la ficha: CASHBACK 3,2%"
+     ]
     }
    ]
   },
@@ -27821,6 +27967,23 @@
       "HTML de la ficha: 6% (cabecera: hasta 6%)"
      ],
      "variante": "Reserva de hotel y alquiler vacacional (sin cupones)"
+    },
+    {
+     "plataforma": "mycashbacks",
+     "pct": 3.2,
+     "hasta_pct": true,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
+     "fin": null,
+     "fuente": "https://www.mycashbacks.com/es/expedia/",
+     "leido": "2026-12-07",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: Expedia cashback 3,2%",
+      "Bloque de la ficha: Hasta el 3,2%"
+     ]
     }
    ]
   },
@@ -28987,6 +29150,24 @@
      "lecturas": [
       "Título de la ficha: 80% código descuento Farnell + 1,25 % Cashback / diciembre",
       "Tarjeta de la oferta: 1,25 % de cashback"
+     ]
+    },
+    {
+     "plataforma": "mycashbacks",
+     "pct": 4.8,
+     "hasta_pct": false,
+     "habitual_pct": 4.8,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
+     "fin": null,
+     "fuente": "https://www.mycashbacks.com/es/farnell/",
+     "leido": "2026-12-07",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: Farnell cashback 4,8%",
+      "Bloque de la ficha: CASHBACK 4,8%"
      ]
     }
    ]
@@ -31541,6 +31722,23 @@
       "HTML de la ficha: 2,80%"
      ],
      "variante": "Compra online"
+    },
+    {
+     "plataforma": "mycashbacks",
+     "pct": 4.8,
+     "hasta_pct": true,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
+     "fin": null,
+     "fuente": "https://www.mycashbacks.com/es/footshop/",
+     "leido": "2026-12-07",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: Footshop cashback 4,8%",
+      "Bloque de la ficha: Hasta el 4,8%"
+     ]
     }
    ]
   },
@@ -37367,6 +37565,23 @@
      "lecturas": [
       "Título de la ficha: 10% cupón Hostinger + 25 % Cashback / diciembre",
       "Tarjeta de la oferta: Hasta 25 % de cashback"
+     ]
+    },
+    {
+     "plataforma": "mycashbacks",
+     "pct": 32.0,
+     "hasta_pct": true,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
+     "fin": null,
+     "fuente": "https://www.mycashbacks.com/es/hostinger/",
+     "leido": "2026-12-07",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: Hostinger cashback 32%",
+      "Bloque de la ficha: Hasta el 32%"
      ]
     }
    ]
@@ -44013,6 +44228,24 @@
       "Bloque de la ficha: Compra online 4,20%",
       "HTML de la ficha: 4,20%"
      ]
+    },
+    {
+     "plataforma": "mycashbacks",
+     "pct": 4.8,
+     "hasta_pct": false,
+     "habitual_pct": 4.8,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
+     "fin": null,
+     "fuente": "https://www.mycashbacks.com/es/kitchenshop/",
+     "leido": "2026-12-07",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: KitchenShop cashback 4,8%",
+      "Bloque de la ficha: CASHBACK 4,8%"
+     ]
     }
    ]
   },
@@ -45188,6 +45421,24 @@
      "lecturas": [
       "Título/meta de la ficha: 6 % cashback (título o meta de la ficha)",
       "Datos de la ficha: cashback 6 %"
+     ]
+    },
+    {
+     "plataforma": "mycashbacks",
+     "pct": 6.4,
+     "hasta_pct": false,
+     "habitual_pct": 6.4,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
+     "fin": null,
+     "fuente": "https://www.mycashbacks.com/es/la-casa-de-las-carcasas/",
+     "leido": "2026-12-07",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: LA CASA DE LAS CARCASAS Cashback 6,4%",
+      "Bloque de la ficha: CASHBACK 6,4%"
      ]
     }
    ]
@@ -47057,6 +47308,23 @@
       "HTML de la ficha: 2% (cabecera: hasta 8%)"
      ],
      "variante": "Cliente recurrente"
+    },
+    {
+     "plataforma": "mycashbacks",
+     "pct": 6.4,
+     "hasta_pct": true,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
+     "fin": null,
+     "fuente": "https://www.mycashbacks.com/es/lenstore/",
+     "leido": "2026-12-07",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: Lenstore Cashback 6,4%",
+      "Bloque de la ficha: Hasta el 6,4%"
+     ]
     }
    ]
   },
@@ -49439,6 +49707,24 @@
       "Bloque de la ficha: Compra online 6%",
       "HTML de la ficha: 6% (cabecera: hasta 6%)"
      ]
+    },
+    {
+     "plataforma": "mycashbacks",
+     "pct": 4.8,
+     "hasta_pct": false,
+     "habitual_pct": 4.8,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
+     "fin": null,
+     "fuente": "https://www.mycashbacks.com/es/lorena-canals/",
+     "leido": "2026-12-07",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: Lorena Canals Cashback 4,8%",
+      "Bloque de la ficha: CASHBACK 4,8%"
+     ]
     }
    ]
   },
@@ -51628,6 +51914,23 @@
       "HTML de la ficha: 5% (cabecera: hasta 10%)"
      ],
      "variante": "En todas las compras para clientes existentes."
+    },
+    {
+     "plataforma": "mycashbacks",
+     "pct": 8.0,
+     "hasta_pct": true,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
+     "fin": null,
+     "fuente": "https://www.mycashbacks.com/es/martinelli/",
+     "leido": "2026-12-07",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: Martinelli cashback 8%",
+      "Bloque de la ficha: Hasta el 8%"
+     ]
     }
    ]
   },
@@ -53880,6 +54183,24 @@
       "Título/meta de la ficha: 2,8 % cashback (título o meta de la ficha)",
       "Datos de la ficha: cashback 2,8 %"
      ]
+    },
+    {
+     "plataforma": "mycashbacks",
+     "pct": 4.48,
+     "hasta_pct": false,
+     "habitual_pct": 4.48,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
+     "fin": null,
+     "fuente": "https://www.mycashbacks.com/es/misako/",
+     "leido": "2026-12-07",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: MISAKO cashback 4,48%",
+      "Bloque de la ficha: CASHBACK 4,48%"
+     ]
     }
    ]
   },
@@ -53924,6 +54245,30 @@
       "HTML de la ficha: 1,00%"
      ],
      "variante": "Compra online"
+    }
+   ]
+  },
+  {
+   "slug": "missoni",
+   "nombre": "Missoni",
+   "filas": [
+    {
+     "plataforma": "mycashbacks",
+     "pct": 3.2,
+     "hasta_pct": false,
+     "habitual_pct": 3.2,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
+     "fin": null,
+     "fuente": "https://www.mycashbacks.com/es/missoni/",
+     "leido": "2026-12-07",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: Missoni Cashback 3,2%",
+      "Bloque de la ficha: CASHBACK 3,2%"
+     ]
     }
    ]
   },
@@ -54079,6 +54424,30 @@
      "lecturas": [
       "Bloque de la ficha: Compra online 3,50%",
       "HTML de la ficha: 3,50%"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "mohito",
+   "nombre": "Mohito",
+   "filas": [
+    {
+     "plataforma": "mycashbacks",
+     "pct": 4.0,
+     "hasta_pct": false,
+     "habitual_pct": 4.0,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
+     "fin": null,
+     "fuente": "https://www.mycashbacks.com/es/mohito/",
+     "leido": "2026-12-07",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: Mohito Cashback 4%",
+      "Bloque de la ficha: CASHBACK 4%"
      ]
     }
    ]
@@ -58227,6 +58596,24 @@
       "Título/meta de la ficha: 1,6 % cashback (título o meta de la ficha)",
       "Datos de la ficha: cashback 1,6 %"
      ]
+    },
+    {
+     "plataforma": "mycashbacks",
+     "pct": 3.2,
+     "hasta_pct": false,
+     "habitual_pct": 3.2,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
+     "fin": null,
+     "fuente": "https://www.mycashbacks.com/es/notino/",
+     "leido": "2026-12-07",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: Notino cashback 3,2%",
+      "Bloque de la ficha: CASHBACK 3,2%"
+     ]
     }
    ]
   },
@@ -59442,6 +59829,23 @@
      "lecturas": [
       "Título de la ficha: 10% código descuento Omio + 2 % Cashback / diciembre",
       "Tarjeta de la oferta: Hasta 2 % de cashback"
+     ]
+    },
+    {
+     "plataforma": "mycashbacks",
+     "pct": 3.2,
+     "hasta_pct": true,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
+     "fin": null,
+     "fuente": "https://www.mycashbacks.com/es/omio/",
+     "leido": "2026-12-07",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: OMIO cashback 3,2%",
+      "Bloque de la ficha: Hasta el 3,2%"
      ]
     }
    ]
@@ -63016,6 +63420,23 @@
      "lecturas": [
       "Título/meta de la ficha: 3 % cashback (título o meta de la ficha)",
       "Datos de la ficha: cashback 3 %"
+     ]
+    },
+    {
+     "plataforma": "mycashbacks",
+     "pct": 4.8,
+     "hasta_pct": true,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
+     "fin": null,
+     "fuente": "https://www.mycashbacks.com/es/padel-nuestro/",
+     "leido": "2026-12-07",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: Padel Nuestro cashback 4,8%",
+      "Bloque de la ficha: Hasta el 4,8%"
      ]
     }
    ]
@@ -67251,6 +67672,24 @@
      "lecturas": [
       "Título/meta de la ficha: 7,5 % cashback (título o meta de la ficha)",
       "Datos de la ficha: cashback 7,5 %"
+     ]
+    },
+    {
+     "plataforma": "mycashbacks",
+     "pct": 12.0,
+     "hasta_pct": false,
+     "habitual_pct": 12.0,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
+     "fin": null,
+     "fuente": "https://www.mycashbacks.com/es/profesorcbd/",
+     "leido": "2026-12-07",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: ProfesorCBD cashback 12%",
+      "Bloque de la ficha: CASHBACK 12%"
      ]
     }
    ]
@@ -72834,6 +73273,23 @@
       "Título/meta de la ficha: 3 % cashback (título o meta de la ficha)",
       "Datos de la ficha: cashback 3 %"
      ]
+    },
+    {
+     "plataforma": "mycashbacks",
+     "pct": 4.8,
+     "hasta_pct": true,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
+     "fin": null,
+     "fuente": "https://www.mycashbacks.com/es/sensilab/",
+     "leido": "2026-12-07",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: Sensilab cashback 4,8%",
+      "Bloque de la ficha: Hasta el 4,8%"
+     ]
     }
    ]
   },
@@ -73345,6 +73801,23 @@
       "HTML de la ficha: 1% (cabecera: hasta 15%)"
      ],
      "variante": "Compra online (cliente recurrente)"
+    },
+    {
+     "plataforma": "mycashbacks",
+     "pct": 12.0,
+     "hasta_pct": true,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
+     "fin": null,
+     "fuente": "https://www.mycashbacks.com/es/shein/",
+     "leido": "2026-12-07",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: SHEIN cashback 12%",
+      "Bloque de la ficha: Hasta el 12%"
+     ]
     }
    ]
   },
@@ -76976,6 +77449,30 @@
      "lecturas": [
       "Bloque de la ficha: Reserva online 6,30%",
       "HTML de la ficha: 6,30%"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "stiga-sports",
+   "nombre": "STIGA Sports",
+   "filas": [
+    {
+     "plataforma": "mycashbacks",
+     "pct": 8.0,
+     "hasta_pct": false,
+     "habitual_pct": 8.0,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
+     "fin": null,
+     "fuente": "https://www.mycashbacks.com/es/stiga-sports/",
+     "leido": "2026-12-07",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: STIGA Sports Cashback 8%",
+      "Bloque de la ficha: CASHBACK 8%"
      ]
     }
    ]
@@ -82518,23 +83015,6 @@
    "slug": "trip-com",
    "nombre": "Trip.com",
    "filas": [
-    {
-     "plataforma": "mycashbacks",
-     "pct": 4.4,
-     "hasta_pct": true,
-     "tipo": "habitual",
-     "tope": null,
-     "primera_compra": false,
-     "detalle": "Se calcula sobre el importe neto (sin IVA, envío ni recargos). Pago automático desde 1 € confirmado.",
-     "fin": null,
-     "fuente": "https://www.mycashbacks.com/es/trip-com/",
-     "leido": "2026-12-07",
-     "doble_lectura": true,
-     "lecturas": [
-      "Título de la ficha: Trip.com cashback 4,4%",
-      "Bloque de la ficha: Hasta el 4,4%"
-     ]
-    },
     {
      "plataforma": "Beruby",
      "pct": 3.85,

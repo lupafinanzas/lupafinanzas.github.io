@@ -46,21 +46,27 @@ if "--prueba" in sys.argv:
 print(len(slugs), "fichas a leer")
 
 RE_TARJETA = re.compile(r"^(Hasta )?([\d.,]+)\s*%\s*de cashback(?: en lugar de ([\d.,]+)\s*%(?:, hasta el (\d{1,2}/\d{1,2}/\d{4}))?)?$", re.I)
+RE_BONO = re.compile(r"\s*\+\s*[\d.,]+\s*€\s*iGraal Bonus$", re.I)
 cambios, vistos, errores = [], set(), 0
 for i, s in enumerate(slugs, 1):
     try:
         st, h = get(f"https://es.igraal.com/codigos-promocionales/{s}")
         if st == 200:
             titulo = limpia((re.search(r"<title>([^<]*)</title>", h) or [None, ""])[1])
-            tits = [(m.start(), limpia(m.group(1))) for m in re.finditer(r'id="offerbasecard-title"[^>]*>([^<]*)<', h)]
-            tarjetas = [t for _, t in tits if t][:2]
-            # 22/10: la fecha de fin está en el icono de reloj de la propia tarjeta («Hasta el dd/mm/aaaa»), antes de su título
-            pos1 = next((p for p, t in tits if t), None)
-            fin_tarjeta = ""
-            if pos1 is not None:
-                mf = re.findall(r"Hasta el (\d{1,2}/\d{1,2}/\d{4})", h[max(0, pos1 - 600):pos1])
-                fin_tarjeta = mf[-1] if mf else ""
-            textos = [limpia(m) for m in re.findall(r'<span class="[^"]*">([^<]*de cashback[^<]*)</span>', h)][:2]
+            # 19/12: nuevo diseño. La primera tarjeta de la lista de ofertas trae un bloque («[Hasta] X % de cashback [en lugar de Y %]»),
+            # un <h3 id="…-title"> y, en sus términos, «Hasta el dd/mm/aaaa». Se lee solo dentro de esa primera tarjeta.
+            tarjetas, textos, fin_tarjeta = [], [], ""
+            ini = h.find("valueoffercard", h.find("offer-card-list-container"))
+            if "offer-card-list-container" in h and ini >= 0:
+                sig = h.find("valueoffercard", ini + 20)
+                card = h[ini:sig if sig > 0 else ini + 8000]
+                m = re.search(r'<h3 id="[^"]*-title"[^>]*>([^<]*)</h3>', card)
+                if m:
+                    tarjetas = [RE_BONO.sub("", limpia(m.group(1)))]
+                    bloque = card[card.find(">") + 1:m.start()]
+                    textos = [limpia(re.sub(r"<[^>]+>", " ", bloque))]
+                    mf = re.search(r"Hasta el (\d{1,2}/\d{1,2}/\d{4})", card[m.end():])
+                    fin_tarjeta = mf.group(1) if mf else ""
             a = re.search(r"\+\s*([\d.,]+)\s*%\s*Cashback", titulo)
             b = RE_TARJETA.match(tarjetas[0]) if tarjetas else None
             c = RE_TARJETA.match(textos[0]) if textos else None
@@ -69,7 +75,7 @@ for i, s in enumerate(slugs, 1):
                 pct = num(b.group(2))
                 if 0 < pct <= 100:
                     hasta = "1" if b.group(1) else "0"
-                    habitual = f"{num(b.group(3)):g}" if b.group(3) else ""
+                    habitual = f"{num(c.group(3)):g}" if c.group(3) else ""  # 19/12: el «en lugar de» va en el bloque C
                     fin = b.group(4) or fin_tarjeta
                     cambios.append("|".join([s, f"{pct:g}", hasta, habitual, fin, "Título de la ficha: " + titulo.replace("|", "/"),
                                              "Tarjeta de la oferta: " + tarjetas[0].replace("|", "/")]))

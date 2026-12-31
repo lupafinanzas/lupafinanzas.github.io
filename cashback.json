@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30",
+ "actualizado": "2026-12-31",
  "nota_metodo": "Datos leídos de las páginas públicas de cada plataforma y comprobados con una segunda lectura independiente. El orden es por lo que recibirías en euros con el importe que elijas, no por comisiones nuestras. No hay enlaces de referido en esta tabla.",
  "tiendas": [
   {
@@ -316,7 +316,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/365rider",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% código descuento 365Rider + 3 % Cashback / diciembre",
@@ -453,7 +453,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/3ina",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 20% código descuento 3INA + 6 % Cashback / diciembre",
@@ -1038,7 +1038,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/acer",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% código descuento Acer + 2,5 % Cashback / diciembre",
@@ -1284,7 +1284,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2027-01-05",
      "fuente": "https://es.igraal.com/codigos-promocionales/adidas",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 80€ código descuento adidas + 5 % Cashback / diciembre",
@@ -1811,7 +1811,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/agoda",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 4% código descuento Agoda + 3 % Cashback / diciembre",
@@ -1951,7 +1951,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/air-france",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 897€ código descuento Air France + 0,7 % Cashback / diciembre",
@@ -2237,7 +2237,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/airhelp",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% código descuento AirHelp + 10 % Cashback / diciembre",
@@ -2670,7 +2670,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/alibaba",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 17,79€ cupón Alibaba + 3 % Cashback / diciembre",
@@ -2854,24 +2854,6 @@
      ]
     },
     {
-     "plataforma": "iGraal",
-     "pct": 2.0,
-     "hasta_pct": false,
-     "habitual_pct": 2.0,
-     "tipo": "habitual",
-     "tope": null,
-     "primera_compra": false,
-     "detalle": "Tarifa de la ficha de iGraal",
-     "fin": "2026-12-30",
-     "fuente": "https://es.igraal.com/codigos-promocionales/aliexpress",
-     "leido": "2026-12-30",
-     "doble_lectura": true,
-     "lecturas": [
-      "Título de la ficha: 200€ cupón AliExpress + 2 % Cashback / diciembre",
-      "Tarjeta de la oferta: 2 % de cashback"
-     ]
-    },
-    {
      "plataforma": "TopCashback",
      "pct": 25.0,
      "hasta_pct": false,
@@ -2887,6 +2869,24 @@
      "lecturas": [
       "Bloque de la ficha: Compra online - Hasta un máximo de 15 € de Cashback. 25%",
       "HTML de la ficha: 25% (cabecera: hasta 25%)"
+     ]
+    },
+    {
+     "plataforma": "iGraal",
+     "pct": 10.0,
+     "hasta_pct": false,
+     "habitual_pct": 2.0,
+     "tipo": "aumentado",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Subida temporal de iGraal",
+     "fin": "2026-12-31",
+     "fuente": "https://es.igraal.com/codigos-promocionales/aliexpress",
+     "leido": "2026-12-31",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: 200€ cupón AliExpress + 10 % Cashback / diciembre",
+      "Tarjeta de la oferta: 10 % de cashback"
      ]
     }
    ]
@@ -3092,7 +3092,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/allianz-assistance",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 105€ código descuento Allianz Assistance + 4 % Cashback / diciembre 2026",
@@ -4005,7 +4005,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/aosom",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% cupón descuento Aosom + 2,75 % Cashback / diciembre",
@@ -4483,7 +4483,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/arganour",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 20% código descuento Arganour + 5 % Cashback / diciembre",
@@ -4622,7 +4622,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/armeria-alvarez",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 90% código promocional Álvarez + 4 % Cashback / diciembre",
@@ -5026,7 +5026,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/asics",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 100€ código promocional Asics + 2 % Cashback / diciembre",
@@ -5166,7 +5166,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/asos",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 15% código descuento ASOS + 3 % Cashback / diciembre",
@@ -5238,7 +5238,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/asus",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% cupón ASUS + 1,75 % Cashback / diciembre",
@@ -5688,7 +5688,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2027-01-10",
      "fuente": "https://es.igraal.com/codigos-promocionales/atida-mifarma",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 20€ cupón Atida / Mifarma + 6 % Cashback / diciembre",
@@ -5769,7 +5769,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/atmosfera-sport",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 3€ código promocional Atmósfera Sport + 2,5 % Cashback / diciembre 2026",
@@ -6043,7 +6043,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/autodesk",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 101€ cupón Autodesk + 4 % Cashback / diciembre",
@@ -6234,7 +6234,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/autodoc",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 3% cupón Autodoc + 4 % Cashback / diciembre",
@@ -6512,7 +6512,7 @@
      "detalle": "Subida temporal de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/avianca",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 547€ código promocional Avianca + 1 % Cashback / diciembre",
@@ -6654,7 +6654,7 @@
      "detalle": "Subida temporal de iGraal",
      "fin": "2027-01-10",
      "fuente": "https://es.igraal.com/codigos-promocionales/avis",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 75€ código descuento Avis + 6 % Cashback / diciembre",
@@ -7016,7 +7016,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/babybjorn",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% código descuento BabyBjörn + 7,5 % Cashback / diciembre",
@@ -7166,7 +7166,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/balay",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% código promocional Balay + 2,5 % Cashback / diciembre",
@@ -7244,7 +7244,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/balearia",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 15% código descuento Baleària + 2,5 % Cashback / diciembre",
@@ -7415,7 +7415,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/banak",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 100€ código descuento Banak + 4 % Cashback / diciembre",
@@ -7658,7 +7658,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/banggood",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 50% cupón Banggood + 6,5 % Cashback / diciembre",
@@ -7955,7 +7955,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/bauhaus",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 80% código descuento BAUHAUS + 1,5 % Cashback / diciembre",
@@ -8002,30 +8002,6 @@
      "lecturas": [
       "Bloque de la ficha: Compra online 2,80%",
       "HTML de la ficha: 2,80%"
-     ]
-    }
-   ]
-  },
-  {
-   "slug": "be-green",
-   "nombre": "Be.Green",
-   "filas": [
-    {
-     "plataforma": "iGraal",
-     "pct": 5.0,
-     "hasta_pct": false,
-     "habitual_pct": 5.0,
-     "tipo": "habitual",
-     "tope": null,
-     "primera_compra": false,
-     "detalle": "Tarifa de la ficha de iGraal",
-     "fin": null,
-     "fuente": "https://es.igraal.com/codigos-promocionales/be-green",
-     "leido": "2026-12-30",
-     "doble_lectura": true,
-     "lecturas": [
-      "Título de la ficha: 10% cupón Be.Green + 5 % Cashback / diciembre",
-      "Tarjeta de la oferta: 5 % de cashback"
      ]
     }
    ]
@@ -9318,7 +9294,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/bitdefender",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 50% cupón Bitdefender + 25 % Cashback / diciembre",
@@ -9426,7 +9402,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/black-limba",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% código descuento Black Limba + 3,5 % Cashback / diciembre",
@@ -10396,7 +10372,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/bosch",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% código promocional Bosch + 2,5 % Cashback / diciembre",
@@ -10683,7 +10659,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/braun",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10€ código descuento Braun + 7 % Cashback / diciembre",
@@ -10873,7 +10849,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/brico-depot",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 50% código descuento Brico Depôt + 3 % Cashback / diciembre",
@@ -11282,7 +11258,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/bstn",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 15% código descuento BSTN + 4 % Cashback / diciembre",
@@ -11455,10 +11431,10 @@
      "detalle": "Subida temporal de iGraal",
      "fin": "2027-01-10",
      "fuente": "https://es.igraal.com/codigos-promocionales/budget",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 15% código descuento Budget + 6 % Cashback / diciembre",
+      "Título de la ficha: 20% código descuento Budget + 6 % Cashback / diciembre",
       "Tarjeta de la oferta: 6 % de cashback"
      ]
     }
@@ -12138,10 +12114,10 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/calvin-klein",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 35% código descuento Calvin Klein + 2,5 % Cashback / dic.",
+      "Título de la ficha: 40% código descuento Calvin Klein + 2,5 % Cashback / diciembre",
       "Tarjeta de la oferta: 2,5 % de cashback"
      ]
     }
@@ -12246,10 +12222,10 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/calzedonia",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 50% código promocional Calzedonia + 3,75 % Cashback / dic.",
+      "Título de la ficha: 50% código promocional Calzedonia + 3,75 % Cashback / diciembre",
       "Tarjeta de la oferta: 3,75 % de cashback"
      ]
     },
@@ -12423,7 +12399,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/camper",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 15% código promocional Camper + 4 % Cashback / diciembre",
@@ -12447,7 +12423,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/camperdays",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 100€ código descuento CamperDays + 1,5 % Cashback / diciembre",
@@ -12849,7 +12825,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/canon",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 590€ código promocional Canon + 2,5 % Cashback / diciembre",
@@ -13304,10 +13280,10 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/casa-del-libro",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 5% código descuento Casa del Libro + 7 % Cashback / dic.",
+      "Título de la ficha: 5% código descuento Casa del Libro + 7 % Cashback / diciembre",
       "Tarjeta de la oferta: Hasta 7 % de cashback"
      ]
     },
@@ -14263,7 +14239,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/centauro",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 20% cupón descuento Centauro + 1,5 % Cashback / diciembre",
@@ -14533,7 +14509,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/cewe",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 19% código descuento CEWE + 7,5 % Cashback / diciembre",
@@ -14913,7 +14889,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/cheerz",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 25% código descuento Cheerz + 5 % Cashback / diciembre",
@@ -16303,7 +16279,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/conforama",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 20€ cupón Conforama + 2,4 % Cashback / diciembre",
@@ -17086,7 +17062,7 @@
      "detalle": "Subida temporal de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/costa-cruceros",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 300€ código descuento Costa Cruceros + 3 % Cashback / diciembre",
@@ -17421,7 +17397,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/crocs",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% código descuento Crocs + 2,75 % Cashback / diciembre",
@@ -17643,7 +17619,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/cult-beauty",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 15% código descuento Cult Beauty + 4 % Cashback / diciembre",
@@ -18009,7 +17985,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/d-franklin",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% código descuento D.Franklin + 3,5 % Cashback / diciembre",
@@ -19655,7 +19631,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/dazn",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 4,99€ código promocional DAZN + 60 % Cashback / diciembre",
@@ -19856,9 +19832,9 @@
      "tope": null,
      "primera_compra": false,
      "detalle": "Subida temporal de iGraal",
-     "fin": "2026-12-30",
+     "fin": "2027-01-01",
      "fuente": "https://es.igraal.com/codigos-promocionales/decathlon",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 600€ código promocional Decathlon + 3 % Cashback / diciembre",
@@ -19956,10 +19932,10 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/decimas",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 50% código promocional Decimas + 3 % Cashback / diciembre",
+      "Título de la ficha: 40% código promocional Decimas + 3 % Cashback / diciembre",
       "Tarjeta de la oferta: Hasta 3 % de cashback"
      ]
     },
@@ -20124,7 +20100,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/delonghi",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 15% código descuento De&#x27;Longhi + 3 % Cashback / diciembre",
@@ -20378,10 +20354,10 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/deporvillage",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 25% código descuento deporvillage + 2 % Cashback / dic.",
+      "Título de la ficha: 25% código descuento deporvillage + 2 % Cashback / diciembre",
       "Tarjeta de la oferta: 2 % de cashback"
      ]
     },
@@ -20590,7 +20566,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/desigual",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 12€ código promocional Desigual + 5 % Cashback / diciembre",
@@ -20770,7 +20746,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/dhgate",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 27€ cupón DHgate + 1 % Cashback / diciembre",
@@ -21936,7 +21912,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/domestika",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% código descuento Domestika + 20 % Cashback / diciembre",
@@ -22044,7 +22020,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/dooers",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% código descuento Dooers + 3 % Cashback / diciembre",
@@ -22275,7 +22251,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/dosfarma",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% cupón Dosfarma + 4 % Cashback / diciembre",
@@ -22299,7 +22275,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/douglas",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 60% código descuento Douglas + 5 % Cashback / diciembre",
@@ -22629,7 +22605,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/dreame",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 170€ código descuento Dreame + 3,5 % Cashback / diciembre",
@@ -22952,7 +22928,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/druni",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% código descuento Druni + 2 % Cashback / diciembre",
@@ -23417,7 +23393,7 @@
      "detalle": "Subida temporal de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/dyson",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 50€ código promocional Dyson + 3 % Cashback / diciembre",
@@ -23543,7 +23519,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/eastpak",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 40€ código promocional Eastpak + 3 % Cashback / diciembre",
@@ -23716,7 +23692,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/ebay",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% cupón eBay + 1 % Cashback / diciembre",
@@ -24313,7 +24289,7 @@
      "detalle": "Subida temporal de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/edreams",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 30€ código promocional eDreams + 5 % Cashback / diciembre",
@@ -24381,7 +24357,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/ekoi",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 60% código promocional EKOI + 3 % Cashback / diciembre",
@@ -25562,7 +25538,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2027-01-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/emirates",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% código promocional Emirates + 1,5 % Cashback / diciembre",
@@ -26162,10 +26138,10 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/entradas-com",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 50€ código descuento Entradas.com + 1 % Cashback / dic.",
+      "Título de la ficha: 50€ código descuento Entradas.com + 1 % Cashback / diciembre",
       "Tarjeta de la oferta: 1 % de cashback"
      ]
     },
@@ -26245,7 +26221,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/esdemarca",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 20% código descuento Esdemarca + 3,85 % Cashback / diciembre",
@@ -26846,7 +26822,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/etam",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 50% código descuento Etam + 3,5 % Cashback / diciembre",
@@ -27218,7 +27194,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/europ-assistance",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 115€ código descuento Redion + 10 % Cashback / diciembre",
@@ -27483,7 +27459,7 @@
      "detalle": "Subida temporal de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/europcar",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 30€ código promocional Europcar + 5 % Cashback / diciembre",
@@ -27573,7 +27549,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/eurowings",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 50€ código descuento Eurowings + 1 % Cashback / diciembre",
@@ -27859,7 +27835,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2027-01-03",
      "fuente": "https://es.igraal.com/codigos-promocionales/expedia",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 300€ cupón Expedia + 2 % Cashback / diciembre",
@@ -28305,7 +28281,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/fanatics",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 50% cupón descuento Fanatics + 1 % Cashback / diciembre",
@@ -28431,7 +28407,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/farfetch",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 70% cupón FARFETCH + 4,25 % Cashback / diciembre",
@@ -28938,10 +28914,10 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/farmacias-direct",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 5€ código descuento Farmaciasdirect + 2 % Cashback / dic.",
+      "Título de la ficha: 5€ código descuento Farmaciasdirect + 2 % Cashback / diciembre",
       "Tarjeta de la oferta: Hasta 2 % de cashback"
      ]
     },
@@ -29078,7 +29054,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/farnell",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 80% código descuento Farnell + 1,25 % Cashback / diciembre",
@@ -29187,6 +29163,24 @@
      "lecturas": [
       "Título/meta de la ficha: 5 % cashback (título o meta de la ficha)",
       "Datos de la ficha: cashback 5 %"
+     ]
+    },
+    {
+     "plataforma": "iGraal",
+     "pct": 3.0,
+     "hasta_pct": false,
+     "habitual_pct": 3.0,
+     "tipo": "habitual",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Tarifa de la ficha de iGraal",
+     "fin": null,
+     "fuente": "https://es.igraal.com/codigos-promocionales/fc-moto",
+     "leido": "2026-12-31",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: 15% cupón FC Moto + 3 % Cashback / diciembre",
+      "Tarjeta de la oferta: 3 % de cashback"
      ]
     }
    ]
@@ -29518,22 +29512,21 @@
     },
     {
      "plataforma": "iGraal",
-     "pct": 3.5,
+     "pct": 2.0,
      "hasta_pct": false,
-     "habitual_pct": 3.5,
+     "habitual_pct": 2.0,
      "tipo": "habitual",
      "tope": null,
      "primera_compra": false,
      "detalle": "Tarifa de la ficha de iGraal",
-     "fin": "2026-12-30",
+     "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/feu-vert",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 20€ código promocional Feu Vert + 3,5 % Cashback / diciembre",
-      "Tarjeta de la oferta: 3,5 % de cashback"
-     ],
-     "cambio_confirmado": true
+      "Título de la ficha: 20€ código promocional Feu Vert + 2 % Cashback / diciembre",
+      "Tarjeta de la oferta: 2 % de cashback"
+     ]
     }
    ]
   },
@@ -29999,7 +29992,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/flex",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 999€ código descuento Flex + 2,5 % Cashback / diciembre",
@@ -30113,7 +30106,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/flexispot",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 30% código descuento Flexispot + 3 % Cashback / diciembre",
@@ -30550,7 +30543,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/flixbus",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 25€ cupón FlixBus + 2,5 % Cashback / diciembre",
@@ -31176,7 +31169,7 @@
      "detalle": "Subida temporal de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/fnac",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 19% código descuento Fnac + 6 % Cashback / diciembre",
@@ -31685,7 +31678,7 @@
      "detalle": "Subida temporal de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/foreo",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 35% código descuento Foreo + 5 % Cashback / diciembre",
@@ -31808,7 +31801,7 @@
      "detalle": "Subida temporal de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/forum-sport",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 20% cupón descuento Forum Sport + 3,5 % Cashback / diciembre",
@@ -32087,7 +32080,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/freshly-cosmetics",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 20% cupón Freshly + 4 % Cashback / diciembre",
@@ -32309,10 +32302,10 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/futbol-emotion",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 85% cupón Fútbol Emotion + 2 % Cashback / diciembre",
+      "Título de la ficha: 76% cupón Fútbol Emotion + 2 % Cashback / diciembre",
       "Tarjeta de la oferta: 2 % de cashback"
      ]
     }
@@ -32451,7 +32444,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/g-star",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 15% código descuento G-Star + 7,5 % Cashback / diciembre",
@@ -32577,7 +32570,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/g2a",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 15% código descuento G2A + 2,5 % Cashback / diciembre",
@@ -33803,7 +33796,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/goldcar",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 50% código promocional Goldcar + 4 % Cashback / diciembre",
@@ -33990,7 +33983,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/google-store",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 134,99€ código promocional Google Store + 3,5 % Cashback / diciembre",
@@ -34289,7 +34282,7 @@
      "detalle": "Subida temporal de iGraal",
      "fin": "2027-01-10",
      "fuente": "https://es.igraal.com/codigos-promocionales/groupon",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% código promocional Groupon + 6 % Cashback / diciembre",
@@ -34406,7 +34399,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/grover",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 30€ cupón Grover + 4 % Cashback / diciembre",
@@ -34777,10 +34770,10 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/h10-hotels",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 20% código promocional H10 Hotels + 2 % Cashback / dic.",
+      "Título de la ficha: 20% código promocional H10 Hotels + 2 % Cashback / diciembre",
       "Tarjeta de la oferta: Hasta 2 % de cashback"
      ]
     },
@@ -35351,7 +35344,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/hawkers",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 50% código promocional Hawkers + 7 % Cashback / diciembre",
@@ -36209,10 +36202,10 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/hofmann",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 12,99€ código descuento Hofmann + 3 % Cashback / diciembre",
+      "Título de la ficha: 50% código descuento Hofmann + 3 % Cashback / diciembre",
       "Tarjeta de la oferta: Hasta 3 % de cashback"
      ]
     },
@@ -36434,7 +36427,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/holidu",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 100€ código descuento Holidu + 2,5 % Cashback / diciembre",
@@ -36863,7 +36856,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/honor",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 100€ cupón Honor + 2,5 % Cashback / diciembre",
@@ -37111,7 +37104,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/hostelworld",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 42% cupón Hostelworld + 15 % Cashback / diciembre",
@@ -37372,7 +37365,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2027-03-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/hostinger",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% cupón Hostinger + 25 % Cashback / diciembre",
@@ -37582,7 +37575,7 @@
      "detalle": "Subida temporal de iGraal",
      "fin": "2027-01-03",
      "fuente": "https://es.igraal.com/codigos-promocionales/hoteles-com",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 47% cupón Hoteles.com + 4 % Cashback / diciembre",
@@ -38436,7 +38429,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2027-01-10",
      "fuente": "https://es.igraal.com/codigos-promocionales/huawei",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 50% cupón Huawei + 4 % Cashback / diciembre",
@@ -38990,10 +38983,10 @@
      "detalle": "Subida temporal de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/iberia-express",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 2% código descuento Iberia Express + 1,35 % Cashback / dic.",
+      "Título de la ficha: 2% código descuento Iberia Express + 1,35 % Cashback / diciembre",
       "Tarjeta de la oferta: 1,35 % de cashback"
      ]
     }
@@ -39074,7 +39067,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/iberlibro",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 80% cupón descuento Iberlibro + 2,5 % Cashback / diciembre",
@@ -39262,7 +39255,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2027-01-10",
      "fuente": "https://es.igraal.com/codigos-promocionales/ibis",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 50% código descuento Ibis + 1,5 % Cashback / diciembre",
@@ -39379,7 +39372,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/ictiva",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 50% código promocional ICTIVA + 6,5 % Cashback / diciembre",
@@ -39601,7 +39594,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/iherb",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 20% cupón iHerb + 2,5 % Cashback / diciembre",
@@ -39769,7 +39762,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/ikea",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 5€ código descuento IKEA + 2 % Cashback / diciembre",
@@ -40048,7 +40041,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/incapto",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 15% cupón Incapto + 3 % Cashback / diciembre",
@@ -40392,10 +40385,10 @@
      "detalle": "Subida temporal de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/interflora",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 29,99€ código promocional Interflora + 5 % Cashback / diciembre",
+      "Título de la ficha: 27,99€ código promocional Interflora + 5 % Cashback / diciembre",
       "Tarjeta de la oferta: 5 % de cashback"
      ]
     },
@@ -40494,10 +40487,10 @@
      "detalle": "Subida temporal de iGraal",
      "fin": "2027-01-24",
      "fuente": "https://es.igraal.com/codigos-promocionales/intermundial",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 10% código descuento InterMundial + 6 % Cashback / dic.",
+      "Título de la ficha: 10% código descuento InterMundial + 6 % Cashback / diciembre",
       "Tarjeta de la oferta: 6 % de cashback"
      ]
     }
@@ -40560,7 +40553,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/intex",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 5% código promocional Intex + 5 % Cashback / diciembre",
@@ -40835,10 +40828,10 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/irobot",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 299€ código promocional iRobot + 2 % Cashback / diciembre",
+      "Título de la ficha: 100€ código promocional iRobot + 2 % Cashback / diciembre",
       "Tarjeta de la oferta: 2 % de cashback"
      ]
     }
@@ -41434,7 +41427,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/jbl",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 118,99€ código promocional JBL + 2 % Cashback / diciembre",
@@ -41496,7 +41489,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/jd-sports",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: Envío código descuento JD Sports + 6 % Cashback / diciembre",
@@ -42353,7 +42346,7 @@
      "detalle": "Subida temporal de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/just-eat",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10€ código descuento Just Eat + 7,5 % Cashback / diciembre",
@@ -42761,7 +42754,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/kappa",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 35% código descuento Kappa + 2,5 % Cashback / diciembre",
@@ -42977,7 +42970,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/kaspersky",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% código promocional Kaspersky + 15 % Cashback / diciembre",
@@ -43189,7 +43182,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/kenwood",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 20% código descuento Kenwood + 3 % Cashback / diciembre",
@@ -43481,7 +43474,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/kiehls",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% código descuento Kiehl&#x27;s + 6 % Cashback / diciembre",
@@ -43760,7 +43753,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/kipling",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 50% código descuento Kipling + 3 % Cashback / diciembre",
@@ -44214,7 +44207,7 @@
      "detalle": "Subida temporal de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/kiwoko",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 15% cupón Kiwoko + 6 % Cashback / diciembre",
@@ -44374,7 +44367,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/klast",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10€ código descuento Klast + 4 % Cashback / diciembre",
@@ -45068,7 +45061,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/l-occitane",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% código promocional L&#x27;Occitane + 4 % Cashback / diciembre",
@@ -45128,7 +45121,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/la-casa-de-las-carcasas",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 23€ código descuento La Casa de las Carcasas + 4 % Cashback / diciembre 2026",
@@ -45516,10 +45509,10 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/la-redoute",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 15% código descuento La Redoute + 4 % Cashback / diciembre",
+      "Título de la ficha: 20€ código descuento La Redoute + 4 % Cashback / diciembre",
       "Tarjeta de la oferta: Hasta 4 % de cashback"
      ]
     },
@@ -45937,7 +45930,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/lancome",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 25% código promocional Lancôme + 6 % Cashback / diciembre",
@@ -46812,10 +46805,10 @@
      "detalle": "Subida temporal de iGraal",
      "fin": "2027-03-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/lego",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 50€ código descuento LEGO + 3,5 % Cashback / diciembre",
+      "Título de la ficha: 20% código descuento LEGO + 3,5 % Cashback / diciembre",
       "Tarjeta de la oferta: Hasta 3,5 % de cashback"
      ]
     }
@@ -46932,7 +46925,7 @@
      "detalle": "Subida temporal de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/lenovo",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 42% cupón Lenovo + 3 % Cashback / diciembre",
@@ -46994,7 +46987,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/lenstore",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 5% cupón descuento Lenstore + 4 % Cashback / diciembre",
@@ -47839,7 +47832,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/liu-jo",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 149€ código promocional Liu Jo + 6,5 % Cashback / diciembre",
@@ -48098,7 +48091,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/loaded",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 20% código descuento Loaded + 2,5 % Cashback / diciembre",
@@ -48586,7 +48579,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/logitech",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 5€ código promocional Logitech + 2 % Cashback / diciembre",
@@ -48859,7 +48852,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/logitravel",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 3% código descuento Logitravel + 2,32 % Cashback / diciembre",
@@ -48992,7 +48985,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2027-01-10",
      "fuente": "https://es.igraal.com/codigos-promocionales/lookfantastic",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 20% código descuento LOOKFANTASTIC + 5 % Cashback / diciembre",
@@ -49862,7 +49855,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/lufthansa",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 585€ código descuento Lufthansa + 0,75 % Cashback / diciembre",
@@ -49963,7 +49956,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/lululemon",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 50% código promocional Lululemon + 2,5 % Cashback / diciembre",
@@ -50548,7 +50541,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/maisons-du-monde",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 50% código promocional Maisons du Monde + 4,5 % Cashback / diciembre 2026",
@@ -50902,10 +50895,10 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/mango-outlet",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 80% + 10% código promocional Mango Outlet + 3 % Cashback / dic.",
+      "Título de la ficha: 80% + 10% código promocional Mango Outlet + 3 % Cashback / diciembre",
       "Tarjeta de la oferta: 3 % de cashback"
      ]
     }
@@ -50944,7 +50937,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/manomano",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 15€ código promocional ManoMano + 5 % Cashback / diciembre",
@@ -51446,10 +51439,10 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/martinelli",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 90,96€ código promocional Martinelli + 5 % Cashback / dic.",
+      "Título de la ficha: 90,96€ código promocional Martinelli + 5 % Cashback / diciembre",
       "Tarjeta de la oferta: Hasta 5 % de cashback"
      ]
     },
@@ -51561,7 +51554,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/marypaz",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% código descuento MARYPAZ + 2 % Cashback / diciembre",
@@ -52402,7 +52395,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2027-01-10",
      "fuente": "https://es.igraal.com/codigos-promocionales/mercure",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 125€ código descuento Mercure + 3 % Cashback / diciembre",
@@ -52905,10 +52898,10 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/michael-kors",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 50% código promocional Michael Kors + 1,5 % Cashback / dic.",
+      "Título de la ficha: 50% código promocional Michael Kors + 1,5 % Cashback / diciembre",
       "Tarjeta de la oferta: 1,5 % de cashback"
      ]
     },
@@ -53098,20 +53091,20 @@
     },
     {
      "plataforma": "iGraal",
-     "pct": 14.0,
+     "pct": 6.5,
      "hasta_pct": true,
      "habitual_pct": 2.0,
      "tipo": "aumentado",
      "tope": null,
      "primera_compra": false,
      "detalle": "Subida temporal de iGraal",
-     "fin": "2026-12-30",
+     "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/miin-cosmetics",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 22% código descuento MiiN Cosmetics + 14 % Cashback / diciembre",
-      "Tarjeta de la oferta: Hasta 14 % de cashback"
+      "Título de la ficha: 22% código descuento MiiN Cosmetics + 6,5 % Cashback / diciembre",
+      "Tarjeta de la oferta: Hasta 6,5 % de cashback"
      ]
     }
    ]
@@ -53204,7 +53197,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/miliboo",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 50% código promocional Miliboo + 4 % Cashback / diciembre",
@@ -53618,7 +53611,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/miravia",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 7€ código descuento Miravia + 7 % Cashback / diciembre",
@@ -54161,7 +54154,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/momcozy",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 30% código descuento Momcozy + 4 % Cashback / diciembre",
@@ -54442,7 +54435,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/motoblouz",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 15% código descuento Motoblouz + 2 % Cashback / diciembre",
@@ -54520,7 +54513,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/motocard",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 20% código descuento Motocard + 2 % Cashback / diciembre",
@@ -54762,7 +54755,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/moulinex",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 15% código descuento Moulinex + 3 % Cashback / diciembre",
@@ -55404,7 +55397,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/musement",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 65% código descuento Musement + 3,5 % Cashback / diciembre",
@@ -55482,7 +55475,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/mustang",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% código promocional Mustang + 3 % Cashback / diciembre",
@@ -55652,7 +55645,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/myheritage",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 5% código descuento MyHeritage + 5 % Cashback / diciembre",
@@ -55854,24 +55847,6 @@
      ]
     },
     {
-     "plataforma": "iGraal",
-     "pct": 8.0,
-     "hasta_pct": true,
-     "habitual_pct": 8.0,
-     "tipo": "habitual",
-     "tope": null,
-     "primera_compra": false,
-     "detalle": "Tarifa de la ficha de iGraal",
-     "fin": "2026-12-30",
-     "fuente": "https://es.igraal.com/codigos-promocionales/myprotein",
-     "leido": "2026-12-30",
-     "doble_lectura": true,
-     "lecturas": [
-      "Título de la ficha: 20% código descuento Myprotein + 8 % Cashback / diciembre",
-      "Tarjeta de la oferta: Hasta 8 % de cashback"
-     ]
-    },
-    {
      "plataforma": "TopCashback",
      "pct": 10.0,
      "hasta_pct": false,
@@ -55908,6 +55883,24 @@
       "HTML de la ficha: 4% (cabecera: hasta 10%)"
      ],
      "variante": "Compra online - Cliente existente"
+    },
+    {
+     "plataforma": "iGraal",
+     "pct": 20.0,
+     "hasta_pct": false,
+     "habitual_pct": 6.0,
+     "tipo": "aumentado",
+     "tope": null,
+     "primera_compra": false,
+     "detalle": "Subida temporal de iGraal",
+     "fin": "2026-12-31",
+     "fuente": "https://es.igraal.com/codigos-promocionales/myprotein",
+     "leido": "2026-12-31",
+     "doble_lectura": true,
+     "lecturas": [
+      "Título de la ficha: 20% código descuento Myprotein + 20 % Cashback / diciembre",
+      "Tarjeta de la oferta: 20 % de cashback"
+     ]
     }
    ]
   },
@@ -56872,7 +56865,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/nespresso",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 40 cápsulas código promocional Nespresso + 3,5 % Cashback / diciembre",
@@ -57514,7 +57507,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/nixon",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 666€ código descuento NIXON + 2,5 % Cashback / diciembre",
@@ -57721,7 +57714,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/nominalia",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 0,90€ código promocional Nominalia + 7 % Cashback / diciembre",
@@ -57847,7 +57840,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/nordvpn",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 36% cupón NordVPN + 40 % Cashback / diciembre",
@@ -57937,7 +57930,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/notino",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 15% código descuento Notino + 1 % Cashback / diciembre",
@@ -58095,7 +58088,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2027-01-10",
      "fuente": "https://es.igraal.com/codigos-promocionales/novotel",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 50% código descuento Novotel + 3 % Cashback / diciembre",
@@ -58294,7 +58287,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/oakley",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% código promocional Oakley + 4 % Cashback / diciembre",
@@ -59220,7 +59213,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/omio",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 25% código descuento Omio + 2 % Cashback / diciembre",
@@ -59631,7 +59624,7 @@
      "detalle": "Subida temporal de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/oral-b",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 12% código descuento Oral-B + 8 % Cashback / diciembre",
@@ -59775,7 +59768,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/orlando-rent-a-car",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 31,61€ código promocional Orlando Rent a Car + 2 % Cashback / diciembre 2026",
@@ -59834,7 +59827,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/oscaro",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 60% código promocional Oscaro + 2,5 % Cashback / diciembre",
@@ -62569,7 +62562,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2027-01-10",
      "fuente": "https://es.igraal.com/codigos-promocionales/paco-perfumerias",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 3€ código descuento Paco Perfumerías + 2 % Cashback / dic.",
@@ -62677,10 +62670,10 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/padel-nuestro",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 10% código descuento Pádel Nuestro + 2,5 % Cashback / dic.",
+      "Título de la ficha: 10% código descuento Pádel Nuestro + 2,5 % Cashback / diciembre",
       "Tarjeta de la oferta: 2,5 % de cashback"
      ]
     },
@@ -63195,7 +63188,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2027-01-06",
      "fuente": "https://es.igraal.com/codigos-promocionales/pandora",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 69€ código descuento Pandora + 4 % Cashback / diciembre",
@@ -63733,10 +63726,10 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/parfumdreams",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 61% código descuento Parfumdreams + 5 % Cashback / diciembre",
+      "Título de la ficha: 12% código descuento Parfumdreams + 5 % Cashback / diciembre",
       "Tarjeta de la oferta: Hasta 5 % de cashback"
      ]
     },
@@ -64270,7 +64263,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/pcbox",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 100€ código descuento PCBox + 3 % Cashback / diciembre",
@@ -65094,10 +65087,10 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/philips-hue",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 30% código promocional Philips Hue + 4,5 % Cashback / dic.",
+      "Título de la ficha: 30% código promocional Philips Hue + 4,5 % Cashback / diciembre",
       "Tarjeta de la oferta: 4,5 % de cashback"
      ]
     },
@@ -65255,7 +65248,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/pikolin",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 5% código descuento Pikolin + 3,2 % Cashback / diciembre",
@@ -65351,7 +65344,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/pikolinos",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: Regalo código promocional Pikolinos + 6 % Cashback / diciembre",
@@ -65476,7 +65469,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/pixartprinting",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 25% cupón descuento Pixartprinting + 5 % Cashback / diciembre",
@@ -66194,7 +66187,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2027-03-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/polo-club",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 15% código descuento Polo Club + 7,5 % Cashback / diciembre",
@@ -66504,7 +66497,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/primeriti",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 88% cupón Primeriti + 3 % Cashback / diciembre",
@@ -66661,7 +66654,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2027-01-10",
      "fuente": "https://es.igraal.com/codigos-promocionales/primor",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 3€ código descuento Primor + 1,75 % Cashback / diciembre",
@@ -66787,10 +66780,10 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/private-sport-shop",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 10% código descuento Private Sport Shop + 1,75 % Cashback / diciembre 2026",
+      "Título de la ficha: 80% código descuento Private Sport Shop + 1,75 % Cashback / diciembre 2026",
       "Tarjeta de la oferta: 1,75 % de cashback"
      ]
     },
@@ -67152,7 +67145,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/promofarma",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 8€ código descuento PromoFarma + 5 % Cashback / diciembre",
@@ -67410,7 +67403,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/puma",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 50% código descuento PUMA + 1 % Cashback / diciembre",
@@ -67687,10 +67680,10 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/qatar-airways",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 12% código descuento Qatar Airways + 1 % Cashback / dic.",
+      "Título de la ficha: 12% código descuento Qatar Airways + 1 % Cashback / diciembre",
       "Tarjeta de la oferta: 1 % de cashback"
      ]
     }
@@ -67887,10 +67880,10 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/quiksilver",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 50% código promocional Quiksilver + 3,5 % Cashback / dic.",
+      "Título de la ficha: 50% código promocional Quiksilver + 3,5 % Cashback / diciembre",
       "Tarjeta de la oferta: 3,5 % de cashback"
      ]
     }
@@ -68037,7 +68030,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/radisson-hotels",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 25% código descuento Radisson + 2 % Cashback / diciembre",
@@ -68267,7 +68260,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2027-01-10",
      "fuente": "https://es.igraal.com/codigos-promocionales/ralph-lauren",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 150€ código promocional Ralph Lauren + 4,5 % Cashback / diciembre",
@@ -68658,7 +68651,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/rebuy",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 8% código descuento reBuy + 2 % Cashback / diciembre",
@@ -68888,7 +68881,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/redbubble",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 25% cupón Redbubble + 2,5 % Cashback / diciembre",
@@ -69420,7 +69413,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/repuestoscoches24",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 18,49€ código descuento Repuestoscoches24 + 4 % Cashback / diciembre 2026",
@@ -70214,7 +70207,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/rowenta",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 15% cupón Rowenta + 3 % Cashback / diciembre",
@@ -70310,7 +70303,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/roxy",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 50% código promocional Roxy + 3,5 % Cashback / diciembre",
@@ -71269,7 +71262,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/saludonnet",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 5% código descuento SaludOnNet + 3 % Cashback / diciembre",
@@ -71373,7 +71366,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/samsung",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 15% código descuento Samsung + 3 % Cashback / diciembre",
@@ -71856,10 +71849,10 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/sarenza",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 20€ código promocional Sarenza + 3 % Cashback / diciembre",
+      "Título de la ficha: 60% código promocional Sarenza + 3 % Cashback / diciembre",
       "Tarjeta de la oferta: 3 % de cashback"
      ]
     },
@@ -72451,10 +72444,10 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/sensilab",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 15% código descuento Sensilab + 4,5 % Cashback / diciembre",
+      "Título de la ficha: 25% código descuento Sensilab + 4,5 % Cashback / diciembre",
       "Tarjeta de la oferta: Hasta 4,5 % de cashback"
      ]
     },
@@ -72855,7 +72848,7 @@
      "detalle": "Subida temporal de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/sharkninja",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% código descuento SharkNinja + 3,5 % Cashback / diciembre",
@@ -72921,7 +72914,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/shein",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 15% cupón SHEIN + 7,5 % Cashback / diciembre",
@@ -73733,7 +73726,7 @@
      "detalle": "Subida temporal de iGraal",
      "fin": "2027-03-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/sinmaletas",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% código promocional Sinmaletas + 7 % Cashback / diciembre",
@@ -73867,7 +73860,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/siroko",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% código descuento Siroko + 3,5 % Cashback / diciembre",
@@ -73987,7 +73980,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/sixt",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 50€ código descuento SIXT + 4 % Cashback / diciembre",
@@ -74092,7 +74085,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/skechers",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 40% código descuento Skechers + 5,5 % Cashback / diciembre",
@@ -74709,7 +74702,7 @@
      "detalle": "Subida temporal de iGraal",
      "fin": "2027-01-03",
      "fuente": "https://es.igraal.com/codigos-promocionales/smartbox",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 15% código promocional Smartbox + 5 % Cashback / diciembre",
@@ -74987,7 +74980,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/snipes",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 71% código descuento Snipes + 2,5 % Cashback / diciembre",
@@ -75465,7 +75458,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/sonos",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 310€ cupón SONOS + 1,5 % Cashback / diciembre",
@@ -75525,7 +75518,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2027-01-10",
      "fuente": "https://es.igraal.com/codigos-promocionales/sony",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 449€ cupón SONY + 5 % Cashback / diciembre",
@@ -75695,7 +75688,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/spalopia",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 5% código descuento Spalopia + 2 % Cashback / diciembre",
@@ -75797,7 +75790,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/spartoo",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 5% código descuento Spartoo + 6,73 % Cashback / diciembre",
@@ -76145,10 +76138,10 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/sportsshoes",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 15% código promocional Sportsshoes + 0,5 % Cashback / dic.",
+      "Título de la ficha: 15% código promocional Sportsshoes + 0,5 % Cashback / diciembre",
       "Tarjeta de la oferta: 0,5 % de cashback"
      ]
     }
@@ -76280,7 +76273,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/sprinter",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 20% código descuento Sprinter + 5,25 % Cashback / diciembre",
@@ -76714,7 +76707,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/stihl",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 5% código promocional STIHL + 4 % Cashback / diciembre",
@@ -77064,7 +77057,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/stylevana",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 25% código descuento Stylevana + 2,5 % Cashback / diciembre",
@@ -77209,7 +77202,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/sunglass-hut",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 150€ código descuento Sunglass Hut + 4 % Cashback / diciembre",
@@ -77359,7 +77352,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/superdry",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% código promocional Superdry + 3 % Cashback / diciembre",
@@ -77798,7 +77791,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/swarovski",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 230€ código promocional Swarovski + 1 % Cashback / diciembre",
@@ -78004,24 +77997,6 @@
    "nombre": "TAP Air Portugal",
    "filas": [
     {
-     "plataforma": "iGraal",
-     "pct": 0.5,
-     "hasta_pct": false,
-     "habitual_pct": 0.5,
-     "tipo": "habitual",
-     "tope": null,
-     "primera_compra": false,
-     "detalle": "Tarifa de la ficha de iGraal",
-     "fin": null,
-     "fuente": "https://es.igraal.com/codigos-promocionales/tap-air-portugal",
-     "leido": "2026-12-30",
-     "doble_lectura": true,
-     "lecturas": [
-      "Título de la ficha: 150€ código promocional TAP Air Portugal + 0,5 % Cashback / diciembre 2026",
-      "Tarjeta de la oferta: 0,5 % de cashback"
-     ]
-    },
-    {
      "plataforma": "Widilo",
      "pct": 0.5,
      "hasta_pct": false,
@@ -78212,7 +78187,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/taurus",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 25€ código descuento Taurus + 3 % Cashback / diciembre",
@@ -78394,7 +78369,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/tefal",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 40% código descuento Tefal + 3 % Cashback / diciembre",
@@ -78693,7 +78668,7 @@
      "detalle": "Subida temporal de iGraal",
      "fin": "2027-01-10",
      "fuente": "https://es.igraal.com/codigos-promocionales/temu",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 80% cupón Temu + 12 % Cashback / diciembre",
@@ -78734,7 +78709,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/tennis-point",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 15% código descuento Tennis Point + 3 % Cashback / diciembre",
@@ -78988,7 +78963,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/teufel",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 100€ código descuento Teufel + 4 % Cashback / diciembre",
@@ -79714,7 +79689,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/ticketmaster",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 125€ código descuento Ticketmaster + 0,5 % Cashback / diciembre",
@@ -79965,7 +79940,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/tienda-real-madrid",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 39€ código descuento Tienda Real Madrid + 2,5 % Cashback / diciembre 2026",
@@ -80105,7 +80080,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/tiendanimal",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 20% cupón Tiendanimal + 3,4 % Cashback / diciembre",
@@ -80363,10 +80338,10 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/timberland",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 10% código promocional Timberland + 2,5 % Cashback / dic.",
+      "Título de la ficha: 10% código promocional Timberland + 2,5 % Cashback / diciembre",
       "Tarjeta de la oferta: 2,5 % de cashback"
      ]
     }
@@ -80597,7 +80572,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/tiqets",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 5% código descuento Tiqets + 2,5 % Cashback / diciembre",
@@ -80825,10 +80800,10 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/tommy-hilfiger",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
-      "Título de la ficha: 30% código descuento Tommy Hilfiger + 2,5 % Cashback / dic.",
+      "Título de la ficha: 30% código descuento Tommy Hilfiger + 2,5 % Cashback / diciembre",
       "Tarjeta de la oferta: 2,5 % de cashback"
      ]
     }
@@ -81043,7 +81018,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/tous",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% código promocional TOUS + 4,14 % Cashback / diciembre",
@@ -81139,7 +81114,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/toysrus",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 50% código descuento ToysRUs + 2,5 % Cashback / diciembre",
@@ -81350,7 +81325,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2027-01-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/trainline",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 25€ código descuento Trainline + 4 % Cashback / diciembre",
@@ -81561,7 +81536,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/trainpal",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10% código promocional TrainPal + 2,5 % Cashback / diciembre",
@@ -81609,7 +81584,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/trasmed",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 15€ código promocional Trasmed + 2 % Cashback / diciembre",
@@ -82318,7 +82293,7 @@
      "detalle": "Subida temporal de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/trip-com",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 50€ código promocional Trip.com + 6 % Cashback / diciembre",
@@ -82885,7 +82860,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/udemy",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 108€ cupón Udemy + 10 % Cashback / diciembre",
@@ -83367,7 +83342,7 @@
      "detalle": "Subida temporal de iGraal",
      "fin": "2027-01-10",
      "fuente": "https://es.igraal.com/codigos-promocionales/under-armour",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 15% código promocional Under Armour + 4 % Cashback / diciembre",
@@ -83535,7 +83510,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/unisa",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 49€ código descuento Unisa + 3,5 % Cashback / diciembre",
@@ -83709,7 +83684,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/urban-outfitters",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 50% código promocional Urban Outfitters + 3 % Cashback / diciembre 2026",
@@ -84153,7 +84128,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/vertbaudet",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 60% código descuento Vertbaudet + 5 % Cashback / diciembre",
@@ -84231,7 +84206,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/vevor",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 5% cupón Vevor + 1,5 % Cashback / diciembre",
@@ -84309,7 +84284,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/viagogo",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 114€ código descuento Viagogo + 3,5 % Cashback / diciembre",
@@ -84370,7 +84345,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/viajes-el-corte-ingles",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 195€ código descuento Viajes El Corte Inglés + 3 % Cashback / diciembre 2026",
@@ -84430,7 +84405,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/viator",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 38€ cupón Viator + 2 % Cashback / diciembre",
@@ -84558,7 +84533,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/vidaxl",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 50€ código descuento vidaXL + 5,5 % Cashback / diciembre",
@@ -84828,7 +84803,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/vinatis",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 10€ código descuento Vinatis + 3 % Cashback / diciembre",
@@ -85162,7 +85137,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/vistaprint",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 50% código descuento Vistaprint + 4 % Cashback / diciembre",
@@ -85525,7 +85500,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/vivo",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 50€ código descuento Vivo + 2,5 % Cashback / diciembre",
@@ -85995,7 +85970,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/vrbo",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 25% código promocional Vrbo + 1 % Cashback / diciembre",
@@ -86220,7 +86195,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/wakkap",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 76,90€ código descuento Wakkap + 1,5 % Cashback / diciembre",
@@ -87122,7 +87097,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/wondershare",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 100€ cupón Wondershare + 15 % Cashback / diciembre",
@@ -87254,7 +87229,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/xiaomi",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 350€ cupón Xiaomi + 2 % Cashback / diciembre",
@@ -87370,7 +87345,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/xp-pen",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 20€ cupón descuento XP-Pen + 3 % Cashback / diciembre",
@@ -87906,7 +87881,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/yesstyle",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 15% código descuento YesStyle + 2 % Cashback / diciembre",
@@ -87990,7 +87965,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/yoox",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 43€ código descuento YOOX + 1,5 % Cashback / diciembre",
@@ -88336,7 +88311,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/yves-rocher",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 50% código descuento Yves Rocher + 10 % Cashback / diciembre",
@@ -88796,7 +88771,7 @@
      "detalle": "Tarifa de la ficha de iGraal",
      "fin": null,
      "fuente": "https://es.igraal.com/codigos-promocionales/zeeman",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 4,99€ código descuento Zeeman + 2,5 % Cashback / diciembre",
@@ -89003,7 +88978,7 @@
      "detalle": "Subida temporal de iGraal",
      "fin": "2026-12-31",
      "fuente": "https://es.igraal.com/codigos-promocionales/zooplus",
-     "leido": "2026-12-30",
+     "leido": "2026-12-31",
      "doble_lectura": true,
      "lecturas": [
       "Título de la ficha: 15% cupón zooplus + 6 % Cashback / diciembre",

@@ -1,61 +1,19 @@
 {
- "actualizado": "2027-01-01",
+ "actualizado": "2027-01-02",
  "descuentos": [
   {
-   "id": "6405f9204ef1",
-   "slug": "desigual",
-   "tienda": "Desigual",
+   "id": "4824627e76a5",
+   "slug": "h-m",
+   "tienda": "H&M",
    "valor": "50%",
    "tipo": "oferta",
    "codigo": null,
-   "caduca": "2027-01-01",
-   "modificado_en_fuente": "2026-12-14",
-   "titulo": "50% de descuento solo para usuarios registrados",
+   "caduca": "2027-01-02",
+   "modificado_en_fuente": "2026-12-17",
+   "titulo": "Hasta 50% de descuento ¡No lo dejes perder!",
    "acumulable": true,
-   "fuente": "https://www.widilo.es/codigo-descuento/desigual",
-   "leido": "2027-01-01"
-  },
-  {
-   "id": "dc1cdc03e94f",
-   "slug": "nespresso",
-   "tienda": "Nespresso",
-   "valor": "40%",
-   "tipo": "oferta",
-   "codigo": null,
-   "caduca": "2027-01-01",
-   "modificado_en_fuente": "2026-12-14",
-   "titulo": "Hasta 40% en café",
-   "acumulable": true,
-   "fuente": "https://www.widilo.es/codigo-descuento/nespresso",
-   "leido": "2027-01-01"
-  },
-  {
-   "id": "22d598e55d4f",
-   "slug": "omio",
-   "tienda": "Omio",
-   "valor": "12%",
-   "tipo": "codigo",
-   "codigo": "P12",
-   "caduca": "2027-01-01",
-   "modificado_en_fuente": "2026-07-09",
-   "titulo": "12% de descuento para nuevos clientes en Japón",
-   "acumulable": true,
-   "fuente": "https://www.widilo.es/codigo-descuento/omio",
-   "leido": "2027-01-01"
-  },
-  {
-   "id": "28b1f1f35eee",
-   "slug": "omio",
-   "tienda": "Omio",
-   "valor": "25%",
-   "tipo": "codigo",
-   "codigo": "O25",
-   "caduca": "2027-01-01",
-   "modificado_en_fuente": "2026-10-20",
-   "titulo": "25% de descuento en billetes de autobús a Brasil",
-   "acumulable": true,
-   "fuente": "https://www.widilo.es/codigo-descuento/omio",
-   "leido": "2027-01-01"
+   "fuente": "https://www.widilo.es/codigo-descuento/h-m",
+   "leido": "2027-01-02"
   },
   {
    "id": "55bfe1bf5c31",
@@ -69,7 +27,7 @@
    "titulo": "¡Descuento de 18€ por persona en la entrada de 2 días!",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/futuroscope",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "75288c2dde9b",
@@ -83,7 +41,7 @@
    "titulo": "¡Descuento de 9€ por persona en la entrada de un día!",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/futuroscope",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "5c4dc8f6f583",
@@ -97,7 +55,7 @@
    "titulo": "¡Encuentra el regalo perfecto con un 50 % de descuento desde 2 productos!",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/yves-rocher",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "fd6284808443",
@@ -111,7 +69,7 @@
    "titulo": "¡Ideas de regalo para Navidad con un 50 % de descuento!",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/yves-rocher",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "5c06dd906500",
@@ -125,7 +83,7 @@
    "titulo": "Consigue hasta un 60% de descuento en artículos seleccionados por tiempo limitado",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/farfetch",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "bb7093bcb1af",
@@ -139,7 +97,21 @@
    "titulo": "50% de descuento en el segundo par + envío gratis",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/ray-ban",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
+  },
+  {
+   "id": "17a247bc79a0",
+   "slug": "levi-s",
+   "tienda": "Levi's",
+   "valor": "50%",
+   "tipo": "oferta",
+   "codigo": null,
+   "caduca": "2027-01-06",
+   "modificado_en_fuente": "2026-12-10",
+   "titulo": "¡Hasta un 50 % en una selección de artículos! Acceso anticipado exclusivo para miembros de Levi's Red Tab",
+   "acumulable": true,
+   "fuente": "https://www.widilo.es/codigo-descuento/levi-s",
+   "leido": "2027-01-02"
   },
   {
    "id": "fda44b3c61b3",
@@ -153,7 +125,7 @@
    "titulo": "Sound Suite: hasta 150€ de regalo",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/lg",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "092e3ba4042a",
@@ -167,7 +139,7 @@
    "titulo": "MRGB evo y QNED evo MiniLED: hasta 2.000€ de regalo",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/lg",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "c645c3b09dd6",
@@ -181,7 +153,7 @@
    "titulo": "Barras de sonido: hasta 300€ de regalo.",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/lg",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "a125632a413b",
@@ -195,7 +167,7 @@
    "titulo": "TV OLED evo Serie C y superiores: hasta 5.000€ de regalo o 10 años de garantía (según modelo)",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/lg",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "3b3ff037e640",
@@ -209,7 +181,7 @@
    "titulo": "Hasta 50% de descuento en el Especial Hogar",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/mediamarkt",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "af0b1b2d9552",
@@ -223,7 +195,7 @@
    "titulo": "3€ de descuento en compras mínimas de 40€",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/miravia",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "a8116923b0c6",
@@ -237,7 +209,7 @@
    "titulo": "3€ de descuento en compras mínimas de 29€",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/miravia",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "b3984ecebf91",
@@ -251,7 +223,7 @@
    "titulo": "¡Ya vienen los Reyes! Ahorra hasta un 50% en tus productos favoritos en Miravia.",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/miravia",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "1951553d2170",
@@ -265,7 +237,7 @@
    "titulo": "5€ de descuento en compras mínimas de 35€",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/miravia",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "e36f71430fab",
@@ -279,7 +251,7 @@
    "titulo": "HASTA -80% EN LOS MEJORES PRODUCTOS Y MARCAS DE PÁDEL",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/padel-market",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "3890bca59b41",
@@ -293,7 +265,7 @@
    "titulo": "Ahorra hasta un 40% en tus regalos de Navidad y Reyes",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/sharkninja",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "1149b8f64678",
@@ -307,7 +279,7 @@
    "titulo": "13€ de descuento en compras mínimas de 129€",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/aliexpress",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "3cce0933aa87",
@@ -321,7 +293,7 @@
    "titulo": "24€ de descuento en compras mínimas de 229€",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/aliexpress",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "108a1fc2415f",
@@ -335,7 +307,7 @@
    "titulo": "2€ de descuento en compras mínimas de 18€",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/aliexpress",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "1f60385225b8",
@@ -349,7 +321,7 @@
    "titulo": "32€ de descuento en compras mínimas de 325€",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/aliexpress",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "fc1191da3e9c",
@@ -363,7 +335,7 @@
    "titulo": "42€ de descuento en compras mínimas de 429€",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/aliexpress",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "dc11cc2ec5af",
@@ -377,7 +349,7 @@
    "titulo": "¡Día del Envío Local x Reyes Magos! Aprovecha los códigos y descubre una amplia selección de productos de calidad en AliExpress",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/aliexpress",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "49380bcebffd",
@@ -391,7 +363,7 @@
    "titulo": "5€ de descuento en compras mínimas de 45€",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/aliexpress",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "09bb84b1b178",
@@ -405,7 +377,7 @@
    "titulo": "8€ de descuento en compras mínimas de 79€",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/aliexpress",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "753f7afc39ff",
@@ -419,7 +391,7 @@
    "titulo": "Consigue un 30% de descuento en sets y calendario de adviento y un 20% de descuento en todos los productos",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/kiehl-s",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "87681f94f51a",
@@ -433,7 +405,7 @@
    "titulo": "20% de descuento con el código",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/esdemarca",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "66b233532486",
@@ -447,7 +419,7 @@
    "titulo": "-30% en Smoothstyle y Speedstyle",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/sharkninja",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "b2f510ff99e1",
@@ -461,7 +433,7 @@
    "titulo": "180 € de descuento en el X300 FE",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/vivo",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "d5d40ea08fee",
@@ -475,7 +447,7 @@
    "titulo": "Hasta 200 € de descuento en el X500 Pro",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/vivo",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "5131e53483bf",
@@ -489,7 +461,7 @@
    "titulo": "Hasta 300 € de descuento en el X500 Pro Max",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/vivo",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "67ef0ee97969",
@@ -503,7 +475,7 @@
    "titulo": "Hasta 339,95 € de descuento en el X Fold6",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/vivo",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "8d47e6893ac8",
@@ -517,7 +489,7 @@
    "titulo": "Hasta 40% de descuento en smartphones y accesorios",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/vivo",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "802c739dfdeb",
@@ -531,7 +503,21 @@
    "titulo": "Hasta 400 € de descuento en el X300 Ultra",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/vivo",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
+  },
+  {
+   "id": "8669f7467f2b",
+   "slug": "desigual",
+   "tienda": "Desigual",
+   "valor": "50%",
+   "tipo": "oferta",
+   "codigo": null,
+   "caduca": "2027-01-17",
+   "modificado_en_fuente": "2026-12-14",
+   "titulo": "50% de descuento en las Rebajas de Invierno",
+   "acumulable": true,
+   "fuente": "https://www.widilo.es/codigo-descuento/desigual",
+   "leido": "2027-01-02"
   },
   {
    "id": "bb1c419e59a9",
@@ -545,7 +531,7 @@
    "titulo": "-20% al reservar en Heritage Grand Mencey con el código descuento Iberostar",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/iberostar",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "2f1c2ea5bf41",
@@ -559,7 +545,7 @@
    "titulo": "-10€ en compras de +99€",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/aosom",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "b7ea212b33e6",
@@ -573,7 +559,7 @@
    "titulo": "-12€ en compras de +89€",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/aosom",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "4831fa1edb9c",
@@ -587,7 +573,7 @@
    "titulo": "-15€ en compras de +119€",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/aosom",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "ac000c5d28cd",
@@ -601,7 +587,7 @@
    "titulo": "-20€ en compras de +169€",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/aosom",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "303ed8ecf2f0",
@@ -615,7 +601,7 @@
    "titulo": "-25€ en compras de +179€",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/aosom",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "cb52274c2164",
@@ -629,7 +615,7 @@
    "titulo": "50% de descuento en el plan MyHeritage Complete",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/myheritage",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "a5c795e96cbc",
@@ -643,7 +629,7 @@
    "titulo": "14 € de descuento en compras de 129 € con el código",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/voghion",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "512d370c993c",
@@ -657,7 +643,7 @@
    "titulo": "21 € de descuento en compras de 189 € con el código",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/voghion",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "1f95bf505a80",
@@ -671,7 +657,7 @@
    "titulo": "8 € de descuento en compras de 79 € con el código",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/voghion",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "304e3dcc223c",
@@ -685,7 +671,7 @@
    "titulo": "Hasta un 40 % de descuento en artículos seleccionados",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/asics",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "a7be54852c96",
@@ -699,7 +685,7 @@
    "titulo": "Rebajas de invierno: Hasta un 50% de descuento en una selección de productos",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/kiko-milano",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "2b59483d3e0e",
@@ -713,7 +699,7 @@
    "titulo": "20€ de descuento en el próximo alquiler con el código",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/grover",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "73334b687669",
@@ -727,7 +713,7 @@
    "titulo": "Entradas al Pola Park con 52% de descuento",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/groupon",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "8945e51bd8d2",
@@ -741,7 +727,7 @@
    "titulo": "Crea tus recuerdos: Fotolibros y regalos hasta 83%",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/groupon",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "a10dc278eb1a",
@@ -755,21 +741,7 @@
    "titulo": "10 % de descuento en la app",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/omio",
-   "leido": "2027-01-01"
-  },
-  {
-   "id": "654d27680581",
-   "slug": "omio",
-   "tienda": "Omio",
-   "valor": "10%",
-   "tipo": "codigo",
-   "codigo": "P10",
-   "caduca": "2027-03-31",
-   "modificado_en_fuente": "2026-12-18",
-   "titulo": "10 % de descuento en la web y en la app",
-   "acumulable": true,
-   "fuente": "https://www.widilo.es/codigo-descuento/omio",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "5032697b0123",
@@ -783,7 +755,7 @@
    "titulo": "40% de descuento en vacaciones frente al mar en los hoteles Iberostar de Europa y África",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/iberostar",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "b32b2d8fe44e",
@@ -797,7 +769,7 @@
    "titulo": "Descuento del 12 % para nuevos clientes en Australia",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/omio",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "fc88fb84b9bd",
@@ -811,7 +783,7 @@
    "titulo": "Entradas para la Champions League desde 25€ ¡No te lo pierdas!",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/ticombo",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "17d084c4f284",
@@ -825,7 +797,7 @@
    "titulo": "25% de descuento para nuevos clientes con el código",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/natuka",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "2ffbe7d5d6aa",
@@ -839,7 +811,7 @@
    "titulo": "25% de descuento para nuevos clientes con el código",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/natuka",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "b88fb1bef3cf",
@@ -853,7 +825,7 @@
    "titulo": "25% de descuento para nuevos clientes con el código",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/natuka",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "4a54cb5c9818",
@@ -867,7 +839,7 @@
    "titulo": "Hasta un 25% de descuento en lifting facial o masaje",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/groupon",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "461279b9e9f2",
@@ -881,7 +853,7 @@
    "titulo": "-33% de descuento en Masaje en pareja",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/groupon",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "83a51de2e922",
@@ -895,7 +867,7 @@
    "titulo": "Hasta un 57% de descuento en escapada relax",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/groupon",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "9e9bc2946028",
@@ -909,7 +881,7 @@
    "titulo": "¡100€ de descuento en compras de más de 999€!",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/campings-com",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "05739930571d",
@@ -923,7 +895,7 @@
    "titulo": "¡50€ de descuento en compras de más de 499€!",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/campings-com",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "cb668937c514",
@@ -937,7 +909,7 @@
    "titulo": "Tu 2º limpiador al -30% en la 2ª unidad comprada",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/yves-rocher",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "cd632c22901c",
@@ -951,7 +923,7 @@
    "titulo": "MUSA KITS VIRTUALES HASTA 20% DTO",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/farmaciasdirect",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "92464c3fc355",
@@ -965,7 +937,7 @@
    "titulo": "¡10% de DESCUENTO en Perfumes NICHE!",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/perfumeria-comas",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   },
   {
    "id": "2b0f95fbedf4",
@@ -979,7 +951,7 @@
    "titulo": "10% de descuento en todos los pedidos futuros con el código exclusivo",
    "acumulable": true,
    "fuente": "https://www.widilo.es/codigo-descuento/udora",
-   "leido": "2027-01-01"
+   "leido": "2027-01-02"
   }
  ]
 }
